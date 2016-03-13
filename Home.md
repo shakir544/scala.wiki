@@ -55,4 +55,9 @@ Welcome to the scala wiki!
 * Keyword "object"  in scala defines a singleton class.
 ## Case Classes 
 * A case class is a class with a case modifier. 
+## Pattern Match 
+* It is similar to switch in imperative languages. 
+* It is used to replace multileve if-else statement. 
+* Scala uses keyword "match" instead of switch. 
+
 	
