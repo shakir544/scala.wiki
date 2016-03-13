@@ -48,13 +48,17 @@ Welcome to the scala wiki!
 ## Classes 
 * It represents a entity with properties and behavior
 * It is mutable data structure. 
+
 ## Objects 
 * An Object has a state, which changes with time.
+
 ## Singletons 
 * A class that can be instantiated only once. 
 * Keyword "object"  in scala defines a singleton class.
+
 ## Case Classes 
 * A case class is a class with a case modifier. 
+
 ## Pattern Match 
 * It is similar to switch in imperative languages. 
 * It is used to replace multileve if-else statement. 
