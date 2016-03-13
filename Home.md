@@ -5,6 +5,7 @@ Welcome to the scala wiki!
 * For example, a task that requires 100 lines in java may require only 10 or 20 lines of code in scala 
 * Scala makes it easier to write multi threaded programs 
 * It helps to write robust code. 
+    
 
 ## Variables 
 * Mutable - var  (discouraged)
@@ -31,16 +32,26 @@ Welcome to the scala wiki!
 * A function which accepts another function as a parameter is a higher order function.
 * It avoids code duplication. 
 
+> Example 
+    
+    def fun(param1 :Int, func : (Int)=>Int):Int = 
+    { 
+       val inc = param1 +100
+       val result = func(inc) 
+       result
+    } 
 	 
 ## Function Literals 
 * Function literal are unnamed or anonymous function in source code. 
 * It can be used in application just like a string literal 
 * It can be passed as an input to a higher order function or method. 
 * It can be assigned to a variable. 
-	Example 
-	Singe statement in function body	 (x :Int) => { x + 100 }   
-	If only one statement, ignore curly braces. 	(x : Int) => x +100  
-	Function literals in Higher order functions 	Val code = encode (10, (x :Int) => x+100) 
+
+> Example 
+
+    (x :Int) => { x + 100 }   
+    (x : Int) => x +100  
+    Val code = encode (10, (x :Int) => x+100) 
 	
 ## Closures
 * They are similar to function literals. But, they accept a parameter which doesn’t belongs to either function literal or local varible. 
@@ -64,4 +75,92 @@ Welcome to the scala wiki!
 * It is used to replace multileve if-else statement. 
 * Scala uses keyword "match" instead of switch. 
 
-	
+## Operators 
+* Scala doesn't have builtin operators. 
+* In scala, every data type is a class. Every operator is a method of a class. 
+
+> Consider the follow example 
+
+    val x = 10 
+    val y = 20 
+    val z = x + y
+
+* "+" is not a built in operation in scala. It is a method defined in class Int. 
+
+> Example 
+
+    val z = x.+(y)
+
+## Traits
+* Trait represents an interface in java.
+
+> Example 
+
+     trait Shape { 
+       def area(): Int
+     } 
+     class Square(length:Int) extends Shape { 
+       def area = length * length
+     } 
+     class Rectangle(length:Int, breadth:Int) extends Shape { 
+       def area = length * breedth 
+     } 
+     val square = new Square(10)
+     val area = square.area
+
+## Tuples 
+* Tuples in scala are containers for storing two or more elements of different types. 
+* The data in tuples are immutable. 
+* The data in tuples cannot be modified, once created. 
+
+> Syntax 
+
+    val twoElements = ("544", true) 
+    val threevalues = ("1","cs",true)
+
+> Access data in tuples 
+
+    val firstElement = twoElements._1
+    val secondElement = twoElements._2
+
+* The index starts from 1. [Note : not like in java which starts with 0] 
+
+## Collections 
+
+* A collection is a container. It can have zero or more elements. 
+* It provides a higher level abstraction for working with data. 
+* With a easy-to-use interface, it eliminates the need to manually iterate or loop over the data elements. 
+
++ Scala collections are broadly classified into three categories. 
+
+1. Sequences 
+2. Sets 
+3. Maps 
+
+### Sequences 
+
++  A sequence represents a collection of elements in a specific order. 
+
+#### Array 
+
++ An Array is an index based sequence of elements.
++ All the elements in the array of same type. 
++ It is  a mutable data structure.
++ The elements in the array can be updated. 
++ We cannot add new elements in the array, once after it is created. 
++ Elements in array are accessed in constant time. 
++ Arrays have zero-base index. 
+
+> Example 
+
+    val arr = Array(10,20,30,40) 
+    arr(0)= 544
+    val first = arr(0) 
+
+##### Basic operations 
+
++ Fetch an element by its index 
++ update an element using its index 
+
+
+
