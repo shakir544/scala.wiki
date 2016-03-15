@@ -162,5 +162,58 @@ Welcome to the scala wiki!
 + Fetch an element by its index 
 + update an element using its index 
 
+### Higher Order function on Collection classes 
+
++ The real power of scala collections come from their higher order functions. 
++ Higher order functions - A function which take another function as input. 
+
+#### Map 
+
++ The map method of a scala collection applies its input function to all the elements in the collection and another collection. 
++ It builds a new collection by applying a function on all the elements of the collection. 
+
+> Example 
+
+    val xs = List(1,2,3,4)
+    val ys = xs.map(x => x *10.0) 
+
+#### FlatMap 
+
++ FlatMap is similar to map. 
++ The flatmap method returns a flattend collection. 
+
+> Example 
+
+    val line = "Scala is easy to learn lang" 
+    val space = " " 
+    val words = line.split(space) 
+    // use flatmap to flatten the collection 
+    val arrayOfChars = words.flatMap(_.toList) 
+
+#### Filter 
+
++ Filter method applies a condition to each element in a collection and returns another collection. 
++ It returns the elements only where the condition is true. 
+
+> Example 
+
+    val xs = (1 to 100).toList 
+    val even = xs.filter(x => x%2 ==0) 
+
+#### foreach 
+
++ The foreach method calls the function for each elements but doesnt return any thing. 
+
+> Example 
+
+    val words = "Scala is easy" 
+    words.foreach(println) 
+
+#### reduce 
+
++ reduce method returns a single value. 
+
+
+
 
 
