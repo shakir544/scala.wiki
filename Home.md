@@ -1,4 +1,4 @@
-Welcome to the scala wiki!
+Welcome to the scala wiki!!!
 # Functional programming 
 
 * It allows programmers to write few lines of code when compared to imperative languages. 
